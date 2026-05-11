@@ -1,0 +1,5 @@
+{
+  "crons": [
+    { "path": "/api/cron/send-due?secret=REPLACE_WITH_CRON_SECRET", "schedule": "*/15 * * * *" }
+  ]
+}
